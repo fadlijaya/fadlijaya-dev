@@ -14,8 +14,13 @@
     ],
     "headers": [
       {
-        "key": "Content-Security-Policy",
-        "value": "script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval';"
+        "source": "**",
+        "headers": [
+          {
+            "key": "Content-Security-Policy",
+            "value": "script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval';"
+          }
+        ]
       }
     ]
   }

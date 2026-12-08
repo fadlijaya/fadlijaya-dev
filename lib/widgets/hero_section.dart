@@ -156,9 +156,7 @@ class _HeroContent extends StatelessWidget {
                 label: 'Unduh CV',
                 style: GlowButtonStyle.ghost,
                 icon: Icons.file_download_outlined,
-                onPressed: () => open(
-                  'https://github.com/fadlijaya/fadlijaya.github.io/raw/master/assets/docs/CV-Fadli-Jaya.pdf',
-                ),
+                onPressed: () => open('cv/CV-Muhammad-Fadli-Jaya.pdf'),
               ),
             ],
           ),
